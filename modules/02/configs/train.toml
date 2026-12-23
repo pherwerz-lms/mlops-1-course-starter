@@ -1,0 +1,13 @@
+# The settings of a training run. Read by train.py.
+
+[data]
+folder = "data"
+train_months = ["2025-01", "2025-02", "2025-03", "2025-04", "2025-05"]
+test_month = "2025-06"
+
+[model]
+kind = "logistic"
+seed = 0
+
+[model.settings]
+alpha = 1.0

@@ -1,0 +1,15 @@
+# A small run for the pipeline: one month to train on, one to test on.
+
+[data]
+folder = "data"
+train_months = ["2025-05"]
+test_month = "2025-06"
+
+[model]
+kind = "boosting"
+seed = 0
+
+[model.settings]
+max_iter = 60
+learning_rate = 0.1
+max_leaf_nodes = 7

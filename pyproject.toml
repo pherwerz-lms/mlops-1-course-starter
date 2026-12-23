@@ -1,0 +1,28 @@
+[project]
+name = "parcels"
+version = "1.0.0"
+description = "Late parcels: a model that is trained, released, watched and replaced"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "fastapi==0.168.4",
+    "mlflow==3.19.0",
+    "numpy==2.5.5",
+    "pandas==3.0.6",
+    "scikit-learn==1.10.0",
+    "uvicorn==0.58.0",
+]
+
+[dependency-groups]
+dev = [
+    "evidently==0.7.23",
+    "httpx==0.29.0",
+    "pytest==9.2.0",
+]
+
+[tool.uv]
+# uv ignores everything that was published later, so that every learner gets the same packages.
+exclude-newer = "2026-12-22T00:00:00Z"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

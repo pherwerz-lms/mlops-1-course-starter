@@ -1,0 +1,9 @@
+# When the monitoring job raises an alert, and who looks at it.
+
+[alerts]
+owner = "Ada"
+least_rows = 100          # fewer predictions than this: no judgement
+least_known = 0.8         # the share of the outcomes that must be known before the accuracy is judged
+least_accuracy = 0.72     # the champion had 0.77 in July
+usual_share_late = 0.21   # the share that the champion called late in July
+largest_change = 0.05     # how far the share may move, up or down

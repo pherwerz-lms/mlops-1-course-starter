@@ -1,0 +1,9 @@
+# What a model must reach before it may be released.
+
+[floors]
+auc = 0.70
+city_accuracy = 0.65
+
+[challenger]
+margin = 0.005
+city_drop = 0.02

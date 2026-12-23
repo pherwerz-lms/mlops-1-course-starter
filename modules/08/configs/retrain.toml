@@ -1,0 +1,13 @@
+# How the model is trained again.
+
+[window]
+months = 2                # how many months to train on, counted back from the last one
+
+[model]
+kind = "boosting"
+seed = 0
+
+[model.settings]
+max_iter = 100
+learning_rate = 0.1
+max_leaf_nodes = 15

@@ -1,0 +1,15 @@
+# The winner of the search in module 3.
+
+[data]
+folder = "data"
+train_months = ["2025-01", "2025-02", "2025-03", "2025-04", "2025-05"]
+test_month = "2025-06"
+
+[model]
+kind = "boosting"
+seed = 0
+
+[model.settings]
+max_iter = 20
+learning_rate = 0.1
+max_leaf_nodes = 8
