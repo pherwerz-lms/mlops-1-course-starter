@@ -21,3 +21,7 @@ You need Git, [uv](https://docs.astral.sh/uv/) 0.14 or later, Docker with Compos
 | `project/` | what you need for the project |
 
 Harmattan Couriers, its people and its parcels are invented. The data were made by a program with a fixed seed.
+
+## Licence
+
+The code and the invented data in this repository are under the MIT licence: see `LICENSE`. You may copy, change and publish them, as long as the notice stays.
